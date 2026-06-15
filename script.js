@@ -1,13 +1,23 @@
 function paparMaklumat(){
 
-    let nama =
-    document.getElementById("nama").value;
+    let nama = document.getElementById("nama").value.trim();
+    let program = document.getElementById("program").value;
+    let email = document.getElementById("email").value.trim();
 
-    let program =
-    document.getElementById("program").value;
+    if(nama === ""){
+        alert("Sila masukkan nama pelajar!");
+        return;
+    }
 
-    let email =
-    document.getElementById("email").value;
+    if(program === ""){
+        alert("Sila pilih program!");
+        return;
+    }
+
+    if(email === ""){
+        alert("Sila masukkan e-mail!");
+        return;
+    }
 
     document.getElementById("output").innerHTML = `
         <h3>Maklumat Pelajar</h3>
