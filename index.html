@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Profil Pelajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Sistem Profil Pelajar</h1>
+
+    <form id="studentForm">
+
+        <label>Nama Pelajar</label>
+        <input type="text" id="nama" placeholder="Masukkan nama" required>
+
+        <label>Program</label>
+        <select id="program" required>
+            <option value="">-- Pilih Program --</option>
+            <option>Multimedia</option>
+            <option>Rangkaian</option>
+            <option>CADD</option>
+            <option>Perisian</option>
+        </select>
+
+        <label>E-mail</label>
+        <input type="email" id="email" placeholder="Masukkan e-mail" required>
+
+        <button type="button" onclick="paparMaklumat()">
+            Papar Maklumat
+        </button>
+
+    </form>
+
+    <div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
